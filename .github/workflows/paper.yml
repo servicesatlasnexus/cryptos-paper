@@ -48,3 +48,5 @@ jobs:
       - name: Report collection failure
         if: steps.collect.outcome != 'success'
         run: exit 1
+
+# Validation retry: close SQLite connections explicitly before sealing.

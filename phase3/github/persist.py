@@ -1,4 +1,5 @@
 """Durable Git snapshot; never force-push or silently initialize a portfolio."""
+from contextlib import closing
 import argparse, hashlib, json, pathlib, sqlite3, subprocess
 
 def git(root, *args):
@@ -10,7 +11,7 @@ def validate(root):
         raise ValueError('Wrong state owner')
     dbpath=root/'runtime/paper.sqlite'
     if not dbpath.is_file(): raise ValueError('Missing database: no automatic reset allowed')
-    with sqlite3.connect(f'file:{dbpath}?mode=rw',uri=True) as db:
+    with closing(sqlite3.connect(f'file:{dbpath}?mode=rw',uri=True)) as db:
         if db.execute('PRAGMA integrity_check').fetchone()[0]!='ok': raise ValueError('Corrupt database')
         st=db.execute('SELECT body FROM state WHERE id=1').fetchone()
         if not st or json.loads(st[0]).get('mode')!='PAPER_ONLY': raise ValueError('Missing paper portfolio')
@@ -28,7 +29,7 @@ def checksums(root):
 
 def seal(root):
     root=pathlib.Path(root);validate(root)
-    with sqlite3.connect(root/'runtime/paper.sqlite') as db:
+    with closing(sqlite3.connect(root/'runtime/paper.sqlite')) as db:
         result=db.execute('PRAGMA wal_checkpoint(TRUNCATE)').fetchone()
         if result[0]!=0: raise ValueError('Database is busy')
         db.execute('PRAGMA journal_mode=DELETE')
