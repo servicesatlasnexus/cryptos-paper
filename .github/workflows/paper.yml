@@ -14,8 +14,8 @@ concurrency:
 jobs:
   paper:
     # Public standard runners only. Private execution is deliberately blocked.
-    # Schedule remains off until a verified manual run and migration review.
-    if: ${{ github.event.repository.private == false && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && (github.event_name == 'workflow_dispatch' || github.event_name == 'push') }}
+    # Schedule enabled after successful hosted run and local automation pause.
+    if: ${{ github.event.repository.private == false && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -49,4 +49,4 @@ jobs:
         if: steps.collect.outcome != 'success'
         run: exit 1
 
-# Validation retry: close SQLite connections explicitly before sealing.
+# Second hosted run verifies durable-state restart after migration.
