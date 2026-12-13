@@ -1,0 +1,4 @@
+*-wal
+*-shm
+run.lock
+*.tmp
