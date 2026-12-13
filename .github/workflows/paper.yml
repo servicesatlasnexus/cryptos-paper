@@ -1,8 +1,5 @@
 name: CRYPTOS paper forward test
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/paper.yml']
   workflow_dispatch:
   schedule:
     - cron: '17 */4 * * *'
@@ -49,4 +46,3 @@ jobs:
         if: steps.collect.outcome != 'success'
         run: exit 1
 
-# Second hosted run verifies durable-state restart after migration.
