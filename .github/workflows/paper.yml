@@ -1,0 +1,50 @@
+name: CRYPTOS paper forward test
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/paper.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: cryptos-paper-state
+  cancel-in-progress: false
+jobs:
+  paper:
+    # Public standard runners only. Private execution is deliberately blocked.
+    # Schedule remains off until a verified manual run and migration review.
+    if: ${{ github.event.repository.private == false && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && (github.event_name == 'workflow_dispatch' || github.event_name == 'push') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          path: code
+          persist-credentials: false
+      - name: Verify frozen rules and regression tests
+        run: python3 -m unittest discover -s code/phase3 -p 'test_*.py'
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: paper-state
+          path: state
+          persist-credentials: false
+      - name: Verify durable state
+        run: python3 code/phase3/github/persist.py verify state
+      - name: Collect public Kraken data and simulate closed candles
+        id: collect
+        continue-on-error: true
+        run: python3 code/phase3/suivi.py --state-dir "$GITHUB_WORKSPACE/state/runtime"
+      - name: Persist transaction and audit trail, including collection failures
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Credentials exist only in this process environment, never in Git files.
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          python3 code/phase3/github/persist.py publish state
+      - name: Report collection failure
+        if: steps.collect.outcome != 'success'
+        run: exit 1

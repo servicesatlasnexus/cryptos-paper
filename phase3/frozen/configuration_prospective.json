@@ -1,0 +1,15 @@
+{
+  "status": "RECHERCHE_PAPIER_UNIQUEMENT_NON_ACTIVEE",
+  "pair": "HYPEUSD",
+  "interval_minutes": 240,
+  "family": "tendance_filtree",
+  "variant": 2,
+  "fee_taker": 0.008,
+  "slippage": 0.001,
+  "reference_capital_cad": 50,
+  "rules_file": "moteur.py",
+  "rules_sha256": "bad8683f5b4c1272325254172233e50f99c3db9d6ddbc2dc292ddeb618bb0db4",
+  "frozen_after": "2026-12-13",
+  "criteria_file": "protocole.json",
+  "note": "Choix exploratoire apr\u00e8s observation; ne pas confondre avec validation. Aucun ordre r\u00e9el ni collecte planifi\u00e9e."
+}

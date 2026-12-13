@@ -1,0 +1,38 @@
+{
+  "families": [
+    "range",
+    "moyenne",
+    "tendance_filtree",
+    "adaptative",
+    "momentum_lent"
+  ],
+  "variants_per_family": 3,
+  "intervals": [
+    1440,
+    240
+  ],
+  "warmup_bars": 120,
+  "initial_training_fraction": 0.5,
+  "oos_folds": 3,
+  "selection": "max median(train first half net, train second half net), min 4 training trades, else cash",
+  "criteria": {
+    "oos_net_positive": true,
+    "profit_factor_min": 1.2,
+    "min_trades": 30,
+    "positive_folds_min": 2,
+    "max_drawdown_pct": 20,
+    "stress_net_positive": true,
+    "positive_fixed_variants_min": 2,
+    "holm_bootstrap_p_max": 0.05
+  },
+  "bootstrap": "stationary block bootstrap mean OOS daily excess over cash, mean block length 10, 1999 replications, fixed seed; Holm over all 80 asset/family/frequency tests",
+  "fees": {
+    "taker": 0.008,
+    "maker": 0.004,
+    "slippage": 0.001,
+    "stress_slippage": 0.003
+  },
+  "capital_cad": 50,
+  "notes": "Seuils de recherche fixes avant calcul; ne suffisent pas a une validation prospective, car periodes deja observees. Aucun objectif patrimonial.",
+  "archive_extension": "4h \u00e9tendu via archives 2026Q1-Q3 apr\u00e8s constat de manque de transactions. R\u00e8gles et seuils inchang\u00e9s; premiers r\u00e9sultats conserv\u00e9s. Correction Holm \u00e9tendue \u00e0 120 tests, dont 40 tests 4h pr\u00e9liminaires. Les 528 recherches ant\u00e9rieures ne sont pas toutes quantifi\u00e9es par cette correction; aucun holdout vierge revendiqu\u00e9."
+}
