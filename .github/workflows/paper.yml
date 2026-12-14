@@ -1,9 +1,12 @@
 name: CRYPTOS paper forward test
-on:
+"on":
+  push:
+    branches: [main]
+    paths: [".github/workflows/paper.yml"]
   workflow_dispatch:
   schedule:
     # Hourly recovery checks; the engine processes only new closed 4h candles.
-    - cron: '23 * * * *'
+    - cron: '37 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -30,6 +33,28 @@ jobs:
           persist-credentials: false
       - name: Verify durable state
         run: python3 code/phase3/github/persist.py verify state
+      - name: Record hosted trigger provenance
+        env:
+          RUN_EVENT: ${{ github.event_name }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+          CODE_SHA: ${{ github.sha }}
+          CRON_EXPRESSION: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PYCODE'
+          import datetime, json, os, pathlib, subprocess
+          root = pathlib.Path('state')
+          evidence = {key: os.environ[key] for key in
+                      ['RUN_EVENT', 'RUN_ID', 'RUN_ATTEMPT', 'CODE_SHA', 'CRON_EXPRESSION']}
+          evidence['state_parent'] = subprocess.check_output(
+              ['git', '-C', str(root), 'rev-parse', 'HEAD'], text=True).strip()
+          evidence['recorded_at'] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+          dest = root / 'runtime' / 'github_runs'
+          dest.mkdir(exist_ok=True)
+          (dest / (evidence['RUN_ID'] + '-' + evidence['RUN_ATTEMPT'] + '.json')).write_text(
+              json.dumps(evidence, indent=2) + '\n')
+          print(json.dumps(evidence))
+          PYCODE
       - name: Collect public Kraken data and simulate closed candles
         id: collect
         continue-on-error: true
