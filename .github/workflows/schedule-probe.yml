@@ -3,7 +3,7 @@ name: CRYPTOS schedule diagnostic
 
 on:
   schedule:
-    - cron: '47 * * * *'
+    - cron: '40 * * * *'
   workflow_dispatch:
 
 permissions:
