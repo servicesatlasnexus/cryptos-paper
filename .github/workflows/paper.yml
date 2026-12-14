@@ -2,7 +2,8 @@ name: CRYPTOS paper forward test
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 */4 * * *'
+    # Hourly recovery checks; the engine processes only new closed 4h candles.
+    - cron: '23 * * * *'
 permissions:
   contents: write
 concurrency:
