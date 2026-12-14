@@ -1,0 +1,20 @@
+
+name: CRYPTOS schedule diagnostic
+
+on:
+  schedule:
+    - cron: '47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show trigger information
+        run: |
+          echo "UTC: $(date -u)"
+          echo "Event: ${{ github.event_name }}"
+          echo "Run ID: ${{ github.run_id }}"
