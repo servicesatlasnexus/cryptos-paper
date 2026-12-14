@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-14T16:38:19Z",
+  "state": "partially_operational",
+  "root_cause": "undetermined; no schedule run created despite valid active workflow",
+  "schedule": "37 * * * *",
+  "schedule_success_observed": false,
+  "schedule_run_count": 0,
+  "activation_reset_confirmed": true,
+  "activation_reset_run": 49335784357,
+  "recovery_run": 49335580460,
+  "recovered_closed_bars": 3,
+  "tests_passed": 8,
+  "history_preserved": true,
+  "duplicates": false,
+  "state_commit": "eff959d3c3c825a150f7b198b74950d7e3a3fc58",
+  "local_automation": "PAUSED",
+  "strategy_unchanged": true,
+  "paid_service_enabled": false,
+  "real_orders": false,
+  "private_kraken_key": false,
+  "next_action": "Observe actual schedule run and matching durable state commit"
+}

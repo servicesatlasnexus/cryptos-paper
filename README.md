@@ -1,3 +1,7 @@
+# État actuel — 14 décembre 2026, 11 h 38 Toronto
+
+**Partiellement opérationnel : le déclenchement automatique reste non validé.** Réactivation API effectuée ; horaire actif à la minute 37 chaque heure UTC. Deux contrôles push réussis, trois bougies rattrapées, historique intégral conservé. Aucun schedule observé au dernier contrôle. [Diagnostic, corrections et preuves](phase3/diagnostic-20261214.md). La tâche locale reste en pause. Les sections ci-dessous relatent les contrôles antérieurs.
+
 # CRYPTOS — HYPE/USD, suivi papier 4 h
 
 Déployé le 13 décembre 2026. Variante 2 figée ; aucun ordre réel et aucune clé Kraken privée.
