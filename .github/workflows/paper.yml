@@ -9,6 +9,7 @@ name: CRYPTOS paper forward test
     - cron: '37 * * * *'
 permissions:
   contents: write
+  actions: write # Temporary, removed after scheduler reset.
 concurrency:
   group: cryptos-paper-state
   cancel-in-progress: false
@@ -20,6 +21,30 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
+      - name: Reinitialize workflow activation once
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PYCODE'
+          import json, os, urllib.request
+          base = 'https://api.github.com/repos/servicesatlasnexus/cryptos-paper/actions/workflows/paper.yml'
+          headers = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                     'Accept': 'application/vnd.github+json', 'User-Agent': 'CRYPTOS-scheduler-diagnostic'}
+          def call(method, suffix=''):
+              with urllib.request.urlopen(urllib.request.Request(base + suffix, headers=headers, method=method), timeout=30) as response:
+                  body = response.read()
+                  print(method, suffix or '/workflow', response.status)
+                  return json.loads(body) if body else None
+          print('before', call('GET')['state'])
+          try:
+              call('PUT', '/disable')
+              print('disabled', call('GET')['state'])
+          finally:
+              call('PUT', '/enable')
+          assert call('GET')['state'] == 'active'
+          print('Reactivation confirmed')
+          PYCODE
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           path: code
