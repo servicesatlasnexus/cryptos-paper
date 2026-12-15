@@ -1,8 +1,8 @@
 {
   "test_id": "hype-autonomy-20261214",
   "mode": "PAPER_ONLY_ACCELERATED_NOT_V2",
-  "phase": "OPEN",
-  "enabled": true,
+  "phase": "DONE",
+  "enabled": false,
   "events": [
     {
       "trade": {
@@ -40,28 +40,51 @@
         },
         "last_bar": 1797309439
       }
+    },
+    {
+      "trade": {
+        "type": "SELL",
+        "reason": "signal_temps",
+        "event_time": "2026-12-15T05:37:14+00:00",
+        "price": 60.079860000000004,
+        "qty": 0.57128726,
+        "fee_usd": 0.2745828688046688,
+        "pnl_usd": -0.6645445579462432
+      },
+      "observed_at": "2026-12-15T05:37:14+00:00",
+      "reference_price": 60.14,
+      "run_id": "49472427508",
+      "trigger": "workflow_dispatch",
+      "run_url": "https://github.com/servicesatlasnexus/cryptos-paper/actions/runs/49472427508",
+      "fee_rate": 0.008,
+      "slippage_rate": 0.001,
+      "slippage_usd": 0.03435721581639827,
+      "portfolio": {
+        "initial": 34.71282083324655,
+        "cash": 34.04827627530031,
+        "equity": 34.04827627530031,
+        "peak": 34.71282083324655,
+        "drawdown": 0.019144066716403785,
+        "realized": -0.6645445579462432,
+        "trades": 1,
+        "position": null,
+        "last_bar": 1797313034
+      }
     }
   ],
   "portfolio": {
     "initial": 34.71282083324655,
-    "cash": 5.435213807913897e-07,
-    "equity": 34.093568294896954,
+    "cash": 34.04827627530031,
+    "equity": 34.04827627530031,
     "peak": 34.71282083324655,
-    "drawdown": 0.017839303274267526,
-    "realized": 0,
-    "trades": 0,
-    "position": {
-      "qty": 0.57128726,
-      "entry": 60.28021999999999,
-      "cost": 34.71282028972517,
-      "stop": 42.21,
-      "trail": 0,
-      "hold": 999999,
-      "time": 1797309439,
-      "peak": 60.28021999999999
-    },
-    "last_bar": 1797309439
+    "drawdown": 0.019144066716403785,
+    "realized": -0.6645445579462432,
+    "trades": 1,
+    "position": null,
+    "last_bar": 1797313034
   },
   "buy_run_id": "49464456574",
-  "buy_time": 1797309439
+  "buy_time": 1797309439,
+  "sell_run_id": "49472427508",
+  "completed_at": "2026-12-15T05:37:14+00:00"
 }
