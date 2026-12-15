@@ -56,6 +56,10 @@ jobs:
         id: collect
         continue-on-error: true
         run: python3 code/phase3/suivi.py --state-dir "$GITHUB_WORKSPACE/state/runtime"
+      - name: One-shot isolated accelerated paper validation
+        id: accelerated
+        continue-on-error: true
+        run: python3 code/phase3/accelerated.py --state-dir "$GITHUB_WORKSPACE/state/runtime/accelerated-hype-20261214"
       - name: Persist transaction and audit trail, including collection failures
         env:
           GH_TOKEN: ${{ github.token }}
@@ -67,5 +71,8 @@ jobs:
           python3 code/phase3/github/persist.py publish state
       - name: Report collection failure
         if: steps.collect.outcome != 'success'
+        run: exit 1
+      - name: Report accelerated validation failure
+        if: steps.accelerated.outcome != 'success'
         run: exit 1
 
