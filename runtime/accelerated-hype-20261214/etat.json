@@ -1,0 +1,17 @@
+{
+  "test_id": "hype-autonomy-20261214",
+  "mode": "PAPER_ONLY_ACCELERATED_NOT_V2",
+  "phase": "ARMED",
+  "enabled": true,
+  "events": [],
+  "portfolio": {
+    "initial": 34.71282083324655,
+    "cash": 34.71282083324655,
+    "equity": 34.71282083324655,
+    "peak": 34.71282083324655,
+    "drawdown": 0,
+    "realized": 0,
+    "trades": 0,
+    "position": null
+  }
+}
