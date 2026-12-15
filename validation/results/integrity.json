@@ -1,0 +1,58 @@
+{
+  "main_before": "6e4c0763f072016ee88fec61fe6f2a3d7ef9ffe5",
+  "main_after": "6e4c0763f072016ee88fec61fe6f2a3d7ef9ffe5",
+  "paper_state_before": "572b378d1eaa00df85e7ba197f4fd033fc12d013",
+  "paper_state_after": "572b378d1eaa00df85e7ba197f4fd033fc12d013",
+  "production_database_sha256": "37501e3bad41824f10c98a5f332f0a43554d8c1e4138b8d1178528e819123aaf",
+  "production_byte_identical": true,
+  "production_checksums_valid": true,
+  "production_counts": {
+    "bars": 731,
+    "events": 11,
+    "runs": 15
+  },
+  "portfolio": {
+    "initial": 34.71282083324655,
+    "cash": 34.71282083324655,
+    "equity": 34.71282083324655,
+    "peak": 34.71282083324655,
+    "drawdown": 0,
+    "realized": 0,
+    "trades": 0,
+    "position": null,
+    "start": 1797148800,
+    "last_bar": 1797278400,
+    "initialized_at": "2026-12-13T06:16:38+00:00",
+    "last_success": "2026-12-15T02:37:13+00:00",
+    "last_market_close": "2026-12-15T00:00:00+00:00",
+    "next_signal": {
+      "entry": false,
+      "target": null,
+      "stopdist": 4.864999999999997,
+      "trail": 3.5,
+      "hold": 90,
+      "exit": false,
+      "regime": "lateral",
+      "atr": 1.389999999999999
+    },
+    "mode": "PAPER_ONLY",
+    "processed_this_run": 0
+  },
+  "last_run": {
+    "id": "2e18afc0-9210-4884-b334-adafdd17462e",
+    "started_at": "2026-12-15T02:37:13.412493+00:00",
+    "mode": "PAPER_ONLY",
+    "status": "OK",
+    "processed": 0,
+    "market_close": "2026-12-15T00:00:00+00:00",
+    "finished_at": "2026-12-15T02:37:13.839592+00:00"
+  },
+  "latest_github_run": {
+    "id": 49448237091,
+    "event": "workflow_dispatch",
+    "success": true
+  },
+  "no_changes_to_production_workflow": true,
+  "no_network_in_test_harness": true,
+  "no_credentials_used_by_test_harness": true
+}

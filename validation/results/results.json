@@ -1,0 +1,3173 @@
+{
+  "A": {
+    "status": "PASS",
+    "trace": [
+      {
+        "bar": [
+          1769400000,
+          50.2,
+          50.6,
+          50.0,
+          50.3,
+          50.3,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 34.71282083324655,
+          "equity": 34.71282083324655,
+          "peak": 34.71282083324655,
+          "drawdown": 0,
+          "realized": 0,
+          "trades": 0,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769385600,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T04:02:00+00:00",
+          "last_market_close": "2026-01-26T04:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T04:02:00+00:00",
+          "last_market_close": "2026-01-26T04:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T04:00:00+00:00",
+          "bar_close": "2026-01-26T08:00:00+00:00",
+          "signal_from": "2026-01-26T00:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "events": [
+            {
+              "type": "BUY",
+              "event_time": "2026-01-26T04:00:00+00:00",
+              "price": 50.2502,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.27549857472737604
+            }
+          ],
+          "equity_usd": 34.16148376650524,
+          "pnl_usd": -0.5513370667413113,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769414400,
+          50.4,
+          50.8,
+          50.2,
+          50.5,
+          50.5,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T08:02:00+00:00",
+          "last_market_close": "2026-01-26T08:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.29731471421461,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.4,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.5
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T08:02:00+00:00",
+          "last_market_close": "2026-01-26T08:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T08:00:00+00:00",
+          "bar_close": "2026-01-26T12:00:00+00:00",
+          "signal_from": "2026-01-26T04:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 34.29731471421461,
+          "pnl_usd": -0.4155061190319458,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769428800,
+          50.6,
+          51.0,
+          50.4,
+          50.7,
+          50.7,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.29731471421461,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.4,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.5
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T12:02:00+00:00",
+          "last_market_close": "2026-01-26T12:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.433145661923994,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.6,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.7
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T12:02:00+00:00",
+          "last_market_close": "2026-01-26T12:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T12:00:00+00:00",
+          "bar_close": "2026-01-26T16:00:00+00:00",
+          "signal_from": "2026-01-26T08:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 34.433145661923994,
+          "pnl_usd": -0.2796751713225589,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769443200,
+          44.0,
+          44.5,
+          43.5,
+          44.0,
+          44.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.433145661923994,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.6,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.7
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T16:02:00+00:00",
+          "last_market_close": "2026-01-26T16:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.0999999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999953
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 29.882808913659893,
+          "equity": 29.882808913659893,
+          "peak": 34.71282083324655,
+          "drawdown": 0.13914201737706855,
+          "realized": -4.83001191958666,
+          "trades": 1,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769443200,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T16:02:00+00:00",
+          "last_market_close": "2026-01-26T16:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.0999999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999953
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T16:00:00+00:00",
+          "bar_close": "2026-01-26T20:00:00+00:00",
+          "signal_from": "2026-01-26T12:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.0999999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999953
+          },
+          "events": [
+            {
+              "type": "SELL",
+              "reason": "gap_stop",
+              "event_time": "2026-01-26T16:00:00+00:00",
+              "price": 43.956,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.24099039109728004,
+              "pnl_usd": -4.83001191958666
+            }
+          ],
+          "equity_usd": 29.882808913659893,
+          "pnl_usd": -4.83001191958666,
+          "realized_pnl_usd": -4.83001191958666,
+          "drawdown_pct": 13.914201737706854
+        }
+      }
+    ],
+    "balance": {
+      "initial": 34.71282083324655,
+      "final": 29.882808913659893,
+      "gross": -4.248966082000003,
+      "fees": 0.5164889658246561,
+      "slippage": 0.06455687176199564,
+      "net": -4.830011919586655,
+      "return_pct": -13.914201737706842,
+      "quantity": 0.6853171100000001,
+      "exit_reason": "gap_stop"
+    },
+    "events": [
+      {
+        "type": "INITIALIZATION",
+        "first_execution_bar": "2026-01-26T04:00:00+00:00",
+        "note": "History is warmup only; first signal must close after initialization."
+      },
+      {
+        "bar_open": "2026-01-26T04:00:00+00:00",
+        "bar_close": "2026-01-26T08:00:00+00:00",
+        "signal_from": "2026-01-26T00:00:00+00:00",
+        "signal": {
+          "entry": true,
+          "target": null,
+          "stopdist": 2.09999999999998,
+          "trail": 3.5,
+          "hold": 90,
+          "exit": false,
+          "regime": "haussier",
+          "atr": 0.5999999999999943
+        },
+        "events": [
+          {
+            "type": "BUY",
+            "event_time": "2026-01-26T04:00:00+00:00",
+            "price": 50.2502,
+            "qty": 0.6853171100000001,
+            "fee_usd": 0.27549857472737604
+          }
+        ],
+        "equity_usd": 34.16148376650524,
+        "pnl_usd": -0.5513370667413113,
+        "realized_pnl_usd": 0,
+        "drawdown_pct": 1.5882807951270395,
+        "recorded_at": "2026-01-26T08:02:00+00:00",
+        "late_replay": false,
+        "spec": {
+          "altname": "HYPEUSD",
+          "wsname": "HYPE/USD",
+          "aclass_base": "currency",
+          "base": "HYPE",
+          "aclass_quote": "currency",
+          "quote": "ZUSD",
+          "lot": "unit",
+          "cost_decimals": 5,
+          "pair_decimals": 2,
+          "lot_decimals": 8,
+          "lot_multiplier": 1,
+          "leverage_buy": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "leverage_sell": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "fees": [],
+          "fees_maker": [],
+          "fee_volume_currency": "ZUSD",
+          "margin_call": 80,
+          "margin_stop": 40,
+          "ordermin": "0.06",
+          "costmin": "0.5",
+          "tick_size": "0.01",
+          "status": "online",
+          "execution_venue": "international",
+          "long_position_limit": 23000,
+          "short_position_limit": 19000
+        }
+      },
+      {
+        "bar_open": "2026-01-26T08:00:00+00:00",
+        "bar_close": "2026-01-26T12:00:00+00:00",
+        "signal_from": "2026-01-26T04:00:00+00:00",
+        "signal": {
+          "entry": true,
+          "target": null,
+          "stopdist": 2.099999999999982,
+          "trail": 3.5,
+          "hold": 90,
+          "exit": false,
+          "regime": "haussier",
+          "atr": 0.5999999999999949
+        },
+        "events": [
+          {
+            "type": "NON_EXECUTION",
+            "reason": "position_held"
+          }
+        ],
+        "equity_usd": 34.29731471421461,
+        "pnl_usd": -0.4155061190319458,
+        "realized_pnl_usd": 0,
+        "drawdown_pct": 1.5882807951270395,
+        "recorded_at": "2026-01-26T12:02:00+00:00",
+        "late_replay": false,
+        "spec": {
+          "altname": "HYPEUSD",
+          "wsname": "HYPE/USD",
+          "aclass_base": "currency",
+          "base": "HYPE",
+          "aclass_quote": "currency",
+          "quote": "ZUSD",
+          "lot": "unit",
+          "cost_decimals": 5,
+          "pair_decimals": 2,
+          "lot_decimals": 8,
+          "lot_multiplier": 1,
+          "leverage_buy": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "leverage_sell": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "fees": [],
+          "fees_maker": [],
+          "fee_volume_currency": "ZUSD",
+          "margin_call": 80,
+          "margin_stop": 40,
+          "ordermin": "0.06",
+          "costmin": "0.5",
+          "tick_size": "0.01",
+          "status": "online",
+          "execution_venue": "international",
+          "long_position_limit": 23000,
+          "short_position_limit": 19000
+        }
+      },
+      {
+        "bar_open": "2026-01-26T12:00:00+00:00",
+        "bar_close": "2026-01-26T16:00:00+00:00",
+        "signal_from": "2026-01-26T08:00:00+00:00",
+        "signal": {
+          "entry": true,
+          "target": null,
+          "stopdist": 2.099999999999982,
+          "trail": 3.5,
+          "hold": 90,
+          "exit": false,
+          "regime": "haussier",
+          "atr": 0.5999999999999949
+        },
+        "events": [
+          {
+            "type": "NON_EXECUTION",
+            "reason": "position_held"
+          }
+        ],
+        "equity_usd": 34.433145661923994,
+        "pnl_usd": -0.2796751713225589,
+        "realized_pnl_usd": 0,
+        "drawdown_pct": 1.5882807951270395,
+        "recorded_at": "2026-01-26T16:02:00+00:00",
+        "late_replay": false,
+        "spec": {
+          "altname": "HYPEUSD",
+          "wsname": "HYPE/USD",
+          "aclass_base": "currency",
+          "base": "HYPE",
+          "aclass_quote": "currency",
+          "quote": "ZUSD",
+          "lot": "unit",
+          "cost_decimals": 5,
+          "pair_decimals": 2,
+          "lot_decimals": 8,
+          "lot_multiplier": 1,
+          "leverage_buy": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "leverage_sell": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "fees": [],
+          "fees_maker": [],
+          "fee_volume_currency": "ZUSD",
+          "margin_call": 80,
+          "margin_stop": 40,
+          "ordermin": "0.06",
+          "costmin": "0.5",
+          "tick_size": "0.01",
+          "status": "online",
+          "execution_venue": "international",
+          "long_position_limit": 23000,
+          "short_position_limit": 19000
+        }
+      },
+      {
+        "bar_open": "2026-01-26T16:00:00+00:00",
+        "bar_close": "2026-01-26T20:00:00+00:00",
+        "signal_from": "2026-01-26T12:00:00+00:00",
+        "signal": {
+          "entry": true,
+          "target": null,
+          "stopdist": 2.0999999999999837,
+          "trail": 3.5,
+          "hold": 90,
+          "exit": false,
+          "regime": "haussier",
+          "atr": 0.5999999999999953
+        },
+        "events": [
+          {
+            "type": "SELL",
+            "reason": "gap_stop",
+            "event_time": "2026-01-26T16:00:00+00:00",
+            "price": 43.956,
+            "qty": 0.6853171100000001,
+            "fee_usd": 0.24099039109728004,
+            "pnl_usd": -4.83001191958666
+          }
+        ],
+        "equity_usd": 29.882808913659893,
+        "pnl_usd": -4.83001191958666,
+        "realized_pnl_usd": -4.83001191958666,
+        "drawdown_pct": 13.914201737706854,
+        "recorded_at": "2026-01-26T20:02:00+00:00",
+        "late_replay": false,
+        "spec": {
+          "altname": "HYPEUSD",
+          "wsname": "HYPE/USD",
+          "aclass_base": "currency",
+          "base": "HYPE",
+          "aclass_quote": "currency",
+          "quote": "ZUSD",
+          "lot": "unit",
+          "cost_decimals": 5,
+          "pair_decimals": 2,
+          "lot_decimals": 8,
+          "lot_multiplier": 1,
+          "leverage_buy": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "leverage_sell": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "fees": [],
+          "fees_maker": [],
+          "fee_volume_currency": "ZUSD",
+          "margin_call": 80,
+          "margin_stop": 40,
+          "ordermin": "0.06",
+          "costmin": "0.5",
+          "tick_size": "0.01",
+          "status": "online",
+          "execution_venue": "international",
+          "long_position_limit": 23000,
+          "short_position_limit": 19000
+        }
+      }
+    ],
+    "attempts": 6
+  },
+  "B": {
+    "status": "PASS",
+    "trace": [
+      {
+        "bar": [
+          1769400000,
+          50.2,
+          50.6,
+          50.0,
+          50.3,
+          50.3,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 34.71282083324655,
+          "equity": 34.71282083324655,
+          "peak": 34.71282083324655,
+          "drawdown": 0,
+          "realized": 0,
+          "trades": 0,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769385600,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T04:02:00+00:00",
+          "last_market_close": "2026-01-26T04:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T04:02:00+00:00",
+          "last_market_close": "2026-01-26T04:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T04:00:00+00:00",
+          "bar_close": "2026-01-26T08:00:00+00:00",
+          "signal_from": "2026-01-26T00:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "events": [
+            {
+              "type": "BUY",
+              "event_time": "2026-01-26T04:00:00+00:00",
+              "price": 50.2502,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.27549857472737604
+            }
+          ],
+          "equity_usd": 34.16148376650524,
+          "pnl_usd": -0.5513370667413113,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769414400,
+          50.4,
+          54.3,
+          50.2,
+          54.0,
+          54.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T08:02:00+00:00",
+          "last_market_close": "2026-01-26T08:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 36.674356299128696,
+          "peak": 36.674356299128696,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 51.02,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 54.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T08:02:00+00:00",
+          "last_market_close": "2026-01-26T08:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T08:00:00+00:00",
+          "bar_close": "2026-01-26T12:00:00+00:00",
+          "signal_from": "2026-01-26T04:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 36.674356299128696,
+          "pnl_usd": 1.9615354658821431,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769428800,
+          54.0,
+          58.3,
+          53.8,
+          58.0,
+          58.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 36.674356299128696,
+          "peak": 36.674356299128696,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 51.02,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 54.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T12:02:00+00:00",
+          "last_market_close": "2026-01-26T12:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.974999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.8499999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 39.39097525331622,
+          "peak": 39.39097525331622,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 54.050000000000004,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 58.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T12:02:00+00:00",
+          "last_market_close": "2026-01-26T12:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.974999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.8499999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T12:00:00+00:00",
+          "bar_close": "2026-01-26T16:00:00+00:00",
+          "signal_from": "2026-01-26T08:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.974999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.8499999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 39.39097525331622,
+          "pnl_usd": 4.678154420069667,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769443200,
+          58.0,
+          62.3,
+          57.8,
+          62.0,
+          62.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 39.39097525331622,
+          "peak": 39.39097525331622,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 54.050000000000004,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 58.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T16:02:00+00:00",
+          "last_market_close": "2026-01-26T16:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 3.9499999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.128571428571424
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 42.10759420750373,
+          "peak": 42.10759420750373,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 57.07,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 62.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769443200,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T16:02:00+00:00",
+          "last_market_close": "2026-01-26T16:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 3.9499999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.128571428571424
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T16:00:00+00:00",
+          "bar_close": "2026-01-26T20:00:00+00:00",
+          "signal_from": "2026-01-26T12:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 3.9499999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.128571428571424
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 42.10759420750373,
+          "pnl_usd": 7.394773374257177,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769457600,
+          60.0,
+          60.3,
+          54.0,
+          55.0,
+          55.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 42.10759420750373,
+          "peak": 42.10759420750373,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 57.07,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 62.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769443200,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T20:02:00+00:00",
+          "last_market_close": "2026-01-26T20:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 4.924999999999985,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.4071428571428528
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 38.759361346467614,
+          "equity": 38.759361346467614,
+          "peak": 42.10759420750373,
+          "drawdown": 0.07951612824366605,
+          "realized": 4.046540513221061,
+          "trades": 1,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769457600,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T20:02:00+00:00",
+          "last_market_close": "2026-01-26T20:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 4.924999999999985,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.4071428571428528
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T20:00:00+00:00",
+          "bar_close": "2026-01-27T00:00:00+00:00",
+          "signal_from": "2026-01-26T16:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 4.924999999999985,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.4071428571428528
+          },
+          "events": [
+            {
+              "type": "SELL",
+              "reason": "stop",
+              "event_time": "2026-01-27T00:00:00+00:00",
+              "price": 57.01293,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.31257549136185847,
+              "pnl_usd": 4.046540513221061
+            }
+          ],
+          "equity_usd": 38.759361346467614,
+          "pnl_usd": 4.046540513221061,
+          "realized_pnl_usd": 4.046540513221061,
+          "drawdown_pct": 7.951612824366605
+        }
+      }
+    ],
+    "balance": {
+      "initial": 34.71282083324655,
+      "final": 38.759361346467614,
+      "gross": 4.708128545699998,
+      "fees": 0.5880740660892345,
+      "slippage": 0.07351396638969984,
+      "net": 4.046540513221064,
+      "return_pct": 11.657192979676976,
+      "quantity": 0.6853171100000001,
+      "exit_reason": "stop"
+    },
+    "events": [
+      {
+        "type": "INITIALIZATION",
+        "first_execution_bar": "2026-01-26T04:00:00+00:00",
+        "note": "History is warmup only; first signal must close after initialization."
+      },
+      {
+        "bar_open": "2026-01-26T04:00:00+00:00",
+        "bar_close": "2026-01-26T08:00:00+00:00",
+        "signal_from": "2026-01-26T00:00:00+00:00",
+        "signal": {
+          "entry": true,
+          "target": null,
+          "stopdist": 2.09999999999998,
+          "trail": 3.5,
+          "hold": 90,
+          "exit": false,
+          "regime": "haussier",
+          "atr": 0.5999999999999943
+        },
+        "events": [
+          {
+            "type": "BUY",
+            "event_time": "2026-01-26T04:00:00+00:00",
+            "price": 50.2502,
+            "qty": 0.6853171100000001,
+            "fee_usd": 0.27549857472737604
+          }
+        ],
+        "equity_usd": 34.16148376650524,
+        "pnl_usd": -0.5513370667413113,
+        "realized_pnl_usd": 0,
+        "drawdown_pct": 1.5882807951270395,
+        "recorded_at": "2026-01-26T08:02:00+00:00",
+        "late_replay": false,
+        "spec": {
+          "altname": "HYPEUSD",
+          "wsname": "HYPE/USD",
+          "aclass_base": "currency",
+          "base": "HYPE",
+          "aclass_quote": "currency",
+          "quote": "ZUSD",
+          "lot": "unit",
+          "cost_decimals": 5,
+          "pair_decimals": 2,
+          "lot_decimals": 8,
+          "lot_multiplier": 1,
+          "leverage_buy": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "leverage_sell": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "fees": [],
+          "fees_maker": [],
+          "fee_volume_currency": "ZUSD",
+          "margin_call": 80,
+          "margin_stop": 40,
+          "ordermin": "0.06",
+          "costmin": "0.5",
+          "tick_size": "0.01",
+          "status": "online",
+          "execution_venue": "international",
+          "long_position_limit": 23000,
+          "short_position_limit": 19000
+        }
+      },
+      {
+        "bar_open": "2026-01-26T08:00:00+00:00",
+        "bar_close": "2026-01-26T12:00:00+00:00",
+        "signal_from": "2026-01-26T04:00:00+00:00",
+        "signal": {
+          "entry": true,
+          "target": null,
+          "stopdist": 2.099999999999982,
+          "trail": 3.5,
+          "hold": 90,
+          "exit": false,
+          "regime": "haussier",
+          "atr": 0.5999999999999949
+        },
+        "events": [
+          {
+            "type": "NON_EXECUTION",
+            "reason": "position_held"
+          }
+        ],
+        "equity_usd": 36.674356299128696,
+        "pnl_usd": 1.9615354658821431,
+        "realized_pnl_usd": 0,
+        "drawdown_pct": 1.5882807951270395,
+        "recorded_at": "2026-01-26T12:02:00+00:00",
+        "late_replay": false,
+        "spec": {
+          "altname": "HYPEUSD",
+          "wsname": "HYPE/USD",
+          "aclass_base": "currency",
+          "base": "HYPE",
+          "aclass_quote": "currency",
+          "quote": "ZUSD",
+          "lot": "unit",
+          "cost_decimals": 5,
+          "pair_decimals": 2,
+          "lot_decimals": 8,
+          "lot_multiplier": 1,
+          "leverage_buy": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "leverage_sell": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "fees": [],
+          "fees_maker": [],
+          "fee_volume_currency": "ZUSD",
+          "margin_call": 80,
+          "margin_stop": 40,
+          "ordermin": "0.06",
+          "costmin": "0.5",
+          "tick_size": "0.01",
+          "status": "online",
+          "execution_venue": "international",
+          "long_position_limit": 23000,
+          "short_position_limit": 19000
+        }
+      },
+      {
+        "bar_open": "2026-01-26T12:00:00+00:00",
+        "bar_close": "2026-01-26T16:00:00+00:00",
+        "signal_from": "2026-01-26T08:00:00+00:00",
+        "signal": {
+          "entry": true,
+          "target": null,
+          "stopdist": 2.974999999999982,
+          "trail": 3.5,
+          "hold": 90,
+          "exit": false,
+          "regime": "haussier",
+          "atr": 0.8499999999999949
+        },
+        "events": [
+          {
+            "type": "NON_EXECUTION",
+            "reason": "position_held"
+          }
+        ],
+        "equity_usd": 39.39097525331622,
+        "pnl_usd": 4.678154420069667,
+        "realized_pnl_usd": 0,
+        "drawdown_pct": 1.5882807951270395,
+        "recorded_at": "2026-01-26T16:02:00+00:00",
+        "late_replay": false,
+        "spec": {
+          "altname": "HYPEUSD",
+          "wsname": "HYPE/USD",
+          "aclass_base": "currency",
+          "base": "HYPE",
+          "aclass_quote": "currency",
+          "quote": "ZUSD",
+          "lot": "unit",
+          "cost_decimals": 5,
+          "pair_decimals": 2,
+          "lot_decimals": 8,
+          "lot_multiplier": 1,
+          "leverage_buy": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "leverage_sell": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "fees": [],
+          "fees_maker": [],
+          "fee_volume_currency": "ZUSD",
+          "margin_call": 80,
+          "margin_stop": 40,
+          "ordermin": "0.06",
+          "costmin": "0.5",
+          "tick_size": "0.01",
+          "status": "online",
+          "execution_venue": "international",
+          "long_position_limit": 23000,
+          "short_position_limit": 19000
+        }
+      },
+      {
+        "bar_open": "2026-01-26T16:00:00+00:00",
+        "bar_close": "2026-01-26T20:00:00+00:00",
+        "signal_from": "2026-01-26T12:00:00+00:00",
+        "signal": {
+          "entry": true,
+          "target": null,
+          "stopdist": 3.9499999999999837,
+          "trail": 3.5,
+          "hold": 90,
+          "exit": false,
+          "regime": "haussier",
+          "atr": 1.128571428571424
+        },
+        "events": [
+          {
+            "type": "NON_EXECUTION",
+            "reason": "position_held"
+          }
+        ],
+        "equity_usd": 42.10759420750373,
+        "pnl_usd": 7.394773374257177,
+        "realized_pnl_usd": 0,
+        "drawdown_pct": 1.5882807951270395,
+        "recorded_at": "2026-01-26T20:02:00+00:00",
+        "late_replay": false,
+        "spec": {
+          "altname": "HYPEUSD",
+          "wsname": "HYPE/USD",
+          "aclass_base": "currency",
+          "base": "HYPE",
+          "aclass_quote": "currency",
+          "quote": "ZUSD",
+          "lot": "unit",
+          "cost_decimals": 5,
+          "pair_decimals": 2,
+          "lot_decimals": 8,
+          "lot_multiplier": 1,
+          "leverage_buy": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "leverage_sell": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "fees": [],
+          "fees_maker": [],
+          "fee_volume_currency": "ZUSD",
+          "margin_call": 80,
+          "margin_stop": 40,
+          "ordermin": "0.06",
+          "costmin": "0.5",
+          "tick_size": "0.01",
+          "status": "online",
+          "execution_venue": "international",
+          "long_position_limit": 23000,
+          "short_position_limit": 19000
+        }
+      },
+      {
+        "bar_open": "2026-01-26T20:00:00+00:00",
+        "bar_close": "2026-01-27T00:00:00+00:00",
+        "signal_from": "2026-01-26T16:00:00+00:00",
+        "signal": {
+          "entry": true,
+          "target": null,
+          "stopdist": 4.924999999999985,
+          "trail": 3.5,
+          "hold": 90,
+          "exit": false,
+          "regime": "haussier",
+          "atr": 1.4071428571428528
+        },
+        "events": [
+          {
+            "type": "SELL",
+            "reason": "stop",
+            "event_time": "2026-01-27T00:00:00+00:00",
+            "price": 57.01293,
+            "qty": 0.6853171100000001,
+            "fee_usd": 0.31257549136185847,
+            "pnl_usd": 4.046540513221061
+          }
+        ],
+        "equity_usd": 38.759361346467614,
+        "pnl_usd": 4.046540513221061,
+        "realized_pnl_usd": 4.046540513221061,
+        "drawdown_pct": 7.951612824366605,
+        "recorded_at": "2026-01-27T00:02:00+00:00",
+        "late_replay": false,
+        "spec": {
+          "altname": "HYPEUSD",
+          "wsname": "HYPE/USD",
+          "aclass_base": "currency",
+          "base": "HYPE",
+          "aclass_quote": "currency",
+          "quote": "ZUSD",
+          "lot": "unit",
+          "cost_decimals": 5,
+          "pair_decimals": 2,
+          "lot_decimals": 8,
+          "lot_multiplier": 1,
+          "leverage_buy": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "leverage_sell": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "fees": [],
+          "fees_maker": [],
+          "fee_volume_currency": "ZUSD",
+          "margin_call": 80,
+          "margin_stop": 40,
+          "ordermin": "0.06",
+          "costmin": "0.5",
+          "tick_size": "0.01",
+          "status": "online",
+          "execution_venue": "international",
+          "long_position_limit": 23000,
+          "short_position_limit": 19000
+        }
+      }
+    ],
+    "attempts": 7
+  },
+  "C": {
+    "status": "PASS",
+    "position_before": {
+      "qty": 0.6853171100000001,
+      "entry": 50.2502,
+      "cost": 34.71282041564938,
+      "stop": 48.2,
+      "trail": 3.5,
+      "hold": 90,
+      "time": 1769400000,
+      "peak": 50.3
+    },
+    "position_after_restart": {
+      "qty": 0.6853171100000001,
+      "entry": 50.2502,
+      "cost": 34.71282041564938,
+      "stop": 48.2,
+      "trail": 3.5,
+      "hold": 90,
+      "time": 1769400000,
+      "peak": 50.3
+    },
+    "rollback_verified": true,
+    "balance": {
+      "initial": 34.71282083324655,
+      "final": 38.759361346467614,
+      "gross": 4.708128545699998,
+      "fees": 0.5880740660892345,
+      "slippage": 0.07351396638969984,
+      "net": 4.046540513221064,
+      "return_pct": 11.657192979676976,
+      "quantity": 0.6853171100000001,
+      "exit_reason": "stop"
+    },
+    "trace": [
+      {
+        "bar": [
+          1769400000,
+          50.2,
+          50.6,
+          50.0,
+          50.3,
+          50.3,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 34.71282083324655,
+          "equity": 34.71282083324655,
+          "peak": 34.71282083324655,
+          "drawdown": 0,
+          "realized": 0,
+          "trades": 0,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769385600,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T04:00:00+00:00",
+          "bar_close": "2026-01-26T08:00:00+00:00",
+          "signal_from": "2026-01-26T00:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "events": [
+            {
+              "type": "BUY",
+              "event_time": "2026-01-26T04:00:00+00:00",
+              "price": 50.2502,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.27549857472737604
+            }
+          ],
+          "equity_usd": 34.16148376650524,
+          "pnl_usd": -0.5513370667413113,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769414400,
+          50.4,
+          54.3,
+          50.2,
+          54.0,
+          54.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T08:02:00+00:00",
+          "last_market_close": "2026-01-26T08:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 36.674356299128696,
+          "peak": 36.674356299128696,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 51.02,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 54.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T08:02:00+00:00",
+          "last_market_close": "2026-01-26T08:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T08:00:00+00:00",
+          "bar_close": "2026-01-26T12:00:00+00:00",
+          "signal_from": "2026-01-26T04:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 36.674356299128696,
+          "pnl_usd": 1.9615354658821431,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769428800,
+          54.0,
+          58.3,
+          53.8,
+          58.0,
+          58.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 36.674356299128696,
+          "peak": 36.674356299128696,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 51.02,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 54.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T12:02:00+00:00",
+          "last_market_close": "2026-01-26T12:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.974999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.8499999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 39.39097525331622,
+          "peak": 39.39097525331622,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 54.050000000000004,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 58.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T12:02:00+00:00",
+          "last_market_close": "2026-01-26T12:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.974999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.8499999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T12:00:00+00:00",
+          "bar_close": "2026-01-26T16:00:00+00:00",
+          "signal_from": "2026-01-26T08:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.974999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.8499999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 39.39097525331622,
+          "pnl_usd": 4.678154420069667,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769443200,
+          58.0,
+          62.3,
+          57.8,
+          62.0,
+          62.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 39.39097525331622,
+          "peak": 39.39097525331622,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 54.050000000000004,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 58.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T16:02:00+00:00",
+          "last_market_close": "2026-01-26T16:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 3.9499999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.128571428571424
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 42.10759420750373,
+          "peak": 42.10759420750373,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 57.07,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 62.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769443200,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T16:02:00+00:00",
+          "last_market_close": "2026-01-26T16:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 3.9499999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.128571428571424
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T16:00:00+00:00",
+          "bar_close": "2026-01-26T20:00:00+00:00",
+          "signal_from": "2026-01-26T12:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 3.9499999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.128571428571424
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 42.10759420750373,
+          "pnl_usd": 7.394773374257177,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769457600,
+          60.0,
+          60.3,
+          54.0,
+          55.0,
+          55.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 42.10759420750373,
+          "peak": 42.10759420750373,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 57.07,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 62.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769443200,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T20:02:00+00:00",
+          "last_market_close": "2026-01-26T20:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 4.924999999999985,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.4071428571428528
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 38.759361346467614,
+          "equity": 38.759361346467614,
+          "peak": 42.10759420750373,
+          "drawdown": 0.07951612824366605,
+          "realized": 4.046540513221061,
+          "trades": 1,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769457600,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T20:02:00+00:00",
+          "last_market_close": "2026-01-26T20:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 4.924999999999985,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.4071428571428528
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T20:00:00+00:00",
+          "bar_close": "2026-01-27T00:00:00+00:00",
+          "signal_from": "2026-01-26T16:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 4.924999999999985,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.4071428571428528
+          },
+          "events": [
+            {
+              "type": "SELL",
+              "reason": "stop",
+              "event_time": "2026-01-27T00:00:00+00:00",
+              "price": 57.01293,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.31257549136185847,
+              "pnl_usd": 4.046540513221061
+            }
+          ],
+          "equity_usd": 38.759361346467614,
+          "pnl_usd": 4.046540513221061,
+          "realized_pnl_usd": 4.046540513221061,
+          "drawdown_pct": 7.951612824366605
+        }
+      }
+    ]
+  },
+  "D": {
+    "status": "PASS",
+    "replays_at_entry": 3,
+    "replays_after_exit": 3,
+    "events_unchanged": true,
+    "balance": {
+      "initial": 34.71282083324655,
+      "final": 29.882808913659893,
+      "gross": -4.248966082000003,
+      "fees": 0.5164889658246561,
+      "slippage": 0.06455687176199564,
+      "net": -4.830011919586655,
+      "return_pct": -13.914201737706842,
+      "quantity": 0.6853171100000001,
+      "exit_reason": "gap_stop"
+    },
+    "trace": [
+      {
+        "bar": [
+          1769400000,
+          50.2,
+          50.6,
+          50.0,
+          50.3,
+          50.3,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 34.71282083324655,
+          "equity": 34.71282083324655,
+          "peak": 34.71282083324655,
+          "drawdown": 0,
+          "realized": 0,
+          "trades": 0,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769385600,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T04:00:00+00:00",
+          "bar_close": "2026-01-26T08:00:00+00:00",
+          "signal_from": "2026-01-26T00:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "events": [
+            {
+              "type": "BUY",
+              "event_time": "2026-01-26T04:00:00+00:00",
+              "price": 50.2502,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.27549857472737604
+            }
+          ],
+          "equity_usd": 34.16148376650524,
+          "pnl_usd": -0.5513370667413113,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769414400,
+          50.4,
+          50.8,
+          50.2,
+          50.5,
+          50.5,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T08:02:00+00:00",
+          "last_market_close": "2026-01-26T08:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.29731471421461,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.4,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.5
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T08:02:00+00:00",
+          "last_market_close": "2026-01-26T08:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T08:00:00+00:00",
+          "bar_close": "2026-01-26T12:00:00+00:00",
+          "signal_from": "2026-01-26T04:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 34.29731471421461,
+          "pnl_usd": -0.4155061190319458,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769428800,
+          50.6,
+          51.0,
+          50.4,
+          50.7,
+          50.7,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.29731471421461,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.4,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.5
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T12:02:00+00:00",
+          "last_market_close": "2026-01-26T12:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.433145661923994,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.6,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.7
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T12:02:00+00:00",
+          "last_market_close": "2026-01-26T12:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T12:00:00+00:00",
+          "bar_close": "2026-01-26T16:00:00+00:00",
+          "signal_from": "2026-01-26T08:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 34.433145661923994,
+          "pnl_usd": -0.2796751713225589,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769443200,
+          44.0,
+          44.5,
+          43.5,
+          44.0,
+          44.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.433145661923994,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.6,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.7
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T16:02:00+00:00",
+          "last_market_close": "2026-01-26T16:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.0999999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999953
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 29.882808913659893,
+          "equity": 29.882808913659893,
+          "peak": 34.71282083324655,
+          "drawdown": 0.13914201737706855,
+          "realized": -4.83001191958666,
+          "trades": 1,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769443200,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T16:02:00+00:00",
+          "last_market_close": "2026-01-26T16:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.0999999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999953
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 1
+        },
+        "record": {
+          "bar_open": "2026-01-26T16:00:00+00:00",
+          "bar_close": "2026-01-26T20:00:00+00:00",
+          "signal_from": "2026-01-26T12:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.0999999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999953
+          },
+          "events": [
+            {
+              "type": "SELL",
+              "reason": "gap_stop",
+              "event_time": "2026-01-26T16:00:00+00:00",
+              "price": 43.956,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.24099039109728004,
+              "pnl_usd": -4.83001191958666
+            }
+          ],
+          "equity_usd": 29.882808913659893,
+          "pnl_usd": -4.83001191958666,
+          "realized_pnl_usd": -4.83001191958666,
+          "drawdown_pct": 13.914201737706854
+        }
+      }
+    ]
+  },
+  "E": {
+    "status": "PASS",
+    "processed_in_one_run": 5,
+    "equals_sequential": true,
+    "balance": {
+      "initial": 34.71282083324655,
+      "final": 38.759361346467614,
+      "gross": 4.708128545699998,
+      "fees": 0.5880740660892345,
+      "slippage": 0.07351396638969984,
+      "net": 4.046540513221064,
+      "return_pct": 11.657192979676976,
+      "quantity": 0.6853171100000001,
+      "exit_reason": "stop"
+    },
+    "trace": [
+      {
+        "bar": [
+          1769400000,
+          50.2,
+          50.6,
+          50.0,
+          50.3,
+          50.3,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 34.71282083324655,
+          "equity": 34.71282083324655,
+          "peak": 34.71282083324655,
+          "drawdown": 0,
+          "realized": 0,
+          "trades": 0,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769385600,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T04:00:00+00:00",
+          "bar_close": "2026-01-26T08:00:00+00:00",
+          "signal_from": "2026-01-26T00:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "events": [
+            {
+              "type": "BUY",
+              "event_time": "2026-01-26T04:00:00+00:00",
+              "price": 50.2502,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.27549857472737604
+            }
+          ],
+          "equity_usd": 34.16148376650524,
+          "pnl_usd": -0.5513370667413113,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769414400,
+          50.4,
+          54.3,
+          50.2,
+          54.0,
+          54.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 34.16148376650524,
+          "peak": 34.71282083324655,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 48.2,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 50.3
+          },
+          "start": 1769400000,
+          "last_bar": 1769400000,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 36.674356299128696,
+          "peak": 36.674356299128696,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 51.02,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 54.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T08:00:00+00:00",
+          "bar_close": "2026-01-26T12:00:00+00:00",
+          "signal_from": "2026-01-26T04:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.099999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 36.674356299128696,
+          "pnl_usd": 1.9615354658821431,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769428800,
+          54.0,
+          58.3,
+          53.8,
+          58.0,
+          58.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 36.674356299128696,
+          "peak": 36.674356299128696,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 51.02,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 54.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769414400,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 39.39097525331622,
+          "peak": 39.39097525331622,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 54.050000000000004,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 58.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T12:00:00+00:00",
+          "bar_close": "2026-01-26T16:00:00+00:00",
+          "signal_from": "2026-01-26T08:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.974999999999982,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.8499999999999949
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 39.39097525331622,
+          "pnl_usd": 4.678154420069667,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769443200,
+          58.0,
+          62.3,
+          57.8,
+          62.0,
+          62.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 39.39097525331622,
+          "peak": 39.39097525331622,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 54.050000000000004,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 58.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769428800,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 42.10759420750373,
+          "peak": 42.10759420750373,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 57.07,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 62.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769443200,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T16:00:00+00:00",
+          "bar_close": "2026-01-26T20:00:00+00:00",
+          "signal_from": "2026-01-26T12:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 3.9499999999999837,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.128571428571424
+          },
+          "events": [
+            {
+              "type": "NON_EXECUTION",
+              "reason": "position_held"
+            }
+          ],
+          "equity_usd": 42.10759420750373,
+          "pnl_usd": 7.394773374257177,
+          "realized_pnl_usd": 0,
+          "drawdown_pct": 1.5882807951270395
+        }
+      },
+      {
+        "bar": [
+          1769457600,
+          60.0,
+          60.3,
+          54.0,
+          55.0,
+          55.0,
+          1000.0,
+          100
+        ],
+        "before": {
+          "initial": 34.71282083324655,
+          "cash": 4.175971710651538e-07,
+          "equity": 42.10759420750373,
+          "peak": 42.10759420750373,
+          "drawdown": 0.015882807951270395,
+          "realized": 0,
+          "trades": 0,
+          "position": {
+            "qty": 0.6853171100000001,
+            "entry": 50.2502,
+            "cost": 34.71282041564938,
+            "stop": 57.07,
+            "trail": 3.5,
+            "hold": 90,
+            "time": 1769400000,
+            "peak": 62.0
+          },
+          "start": 1769400000,
+          "last_bar": 1769443200,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "after": {
+          "initial": 34.71282083324655,
+          "cash": 38.759361346467614,
+          "equity": 38.759361346467614,
+          "peak": 42.10759420750373,
+          "drawdown": 0.07951612824366605,
+          "realized": 4.046540513221061,
+          "trades": 1,
+          "position": null,
+          "start": 1769400000,
+          "last_bar": 1769457600,
+          "initialized_at": "2026-01-26T00:02:00+00:00",
+          "last_success": "2026-01-26T00:02:00+00:00",
+          "last_market_close": "2026-01-26T00:00:00+00:00",
+          "next_signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 2.09999999999998,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 0.5999999999999943
+          },
+          "mode": "PAPER_ONLY",
+          "processed_this_run": 0
+        },
+        "record": {
+          "bar_open": "2026-01-26T20:00:00+00:00",
+          "bar_close": "2026-01-27T00:00:00+00:00",
+          "signal_from": "2026-01-26T16:00:00+00:00",
+          "signal": {
+            "entry": true,
+            "target": null,
+            "stopdist": 4.924999999999985,
+            "trail": 3.5,
+            "hold": 90,
+            "exit": false,
+            "regime": "haussier",
+            "atr": 1.4071428571428528
+          },
+          "events": [
+            {
+              "type": "SELL",
+              "reason": "stop",
+              "event_time": "2026-01-27T00:00:00+00:00",
+              "price": 57.01293,
+              "qty": 0.6853171100000001,
+              "fee_usd": 0.31257549136185847,
+              "pnl_usd": 4.046540513221061
+            }
+          ],
+          "equity_usd": 38.759361346467614,
+          "pnl_usd": 4.046540513221061,
+          "realized_pnl_usd": 4.046540513221061,
+          "drawdown_pct": 7.951612824366605
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+test_A_loss (__main__.CycleTests) ... ok
+test_B_profit (__main__.CycleTests) ... ok
+test_C_interruption (__main__.CycleTests) ... ok
+test_D_duplicates (__main__.CycleTests) ... ok
+test_E_catchup (__main__.CycleTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.874s
+
+OK
