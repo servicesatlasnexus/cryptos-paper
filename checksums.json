@@ -9,7 +9,7 @@
   "runtime/accelerated-hype-20261214/raw/49472427508_AssetPairs.json": "886a94793d560f2085373653d4fa6a278ed7375dbac26e7082a13b1d63ffb7c6",
   "runtime/accelerated-hype-20261214/raw/49472427508_Ticker.json": "29f16e52b9a8a2c752fb306840c8b23dfcb606508812dc81d5d37eff61f8bbcd",
   "runtime/accelerated-hype-20261214/raw/49472427508_Time.json": "fd8f12e1776095bc4ba957fd331f91fe9abb6940c3ec54b6b9a82e8216e2182c",
-  "runtime/etat.json": "b900ab7d38a2fdeb807650a35c1cdbc3ef5a843c38fb678a9cad7c3c587b7107",
+  "runtime/etat.json": "382e2113ddac8f8d017b12256568c728bc9f25cc6ac0204fbd3683a355989187",
   "runtime/github_runs/49335580460-1.json": "3fb9d9e2c48dda2804d5a109072df9b43aa86609687299b6392c7e3cf5f1483e",
   "runtime/github_runs/49335784357-1.json": "1808742cb677b34d61d57fe1f5905027a9cec0e07a03fab9a7ba6b8511ba942c",
   "runtime/github_runs/49373249342-1.json": "c330492a4968f3e49ae30766ee8ad61381d251f25f97026e6209889c127c3fdd",
@@ -218,9 +218,10 @@
   "runtime/github_runs/51001936027-1.json": "387bb0c5ba4ec61e0cd0db203cc18286fcffb2574a05e1329a408692beb8c793",
   "runtime/github_runs/51012499573-1.json": "e8bb5159d1ffe347e36b3d680fe69d2cf9bc6f45575ddcd7e9732daf565211d7",
   "runtime/github_runs/51022882945-1.json": "129fb5882b5577d3bd747bc21cd9dfa0e8e2eca439792d3d25e3a16f9aef39a8",
+  "runtime/github_runs/51024075609-1.json": "9aa4338968126089d6fad7ffb8c88f9321f03811943e3b943db6b5939a45bc4c",
   "runtime/journal.jsonl": "4e431a79196124185a03aa827eb8ca09b6204a8dfb63e3d2bb6bfbbb9062a1dd",
-  "runtime/journal.txt": "206248c5080858cd113c6cfe4c3c55f7b6f411364aec3ca6c0cc4178b39fe315",
-  "runtime/paper.sqlite": "3385271d1c00dc4ead0be4ba3a519a9e55270c7168d168be718f7cc809faa91e",
+  "runtime/journal.txt": "5183bf0741be0922ce9afbaee457de1dddbba4ae7031f6e4a6bbe2a9db8b7159",
+  "runtime/paper.sqlite": "17e87e31cd21363e3175c2842dc783ef5f3463a3f59d73f0b5593b6b2fb5a71e",
   "runtime/raw/003a1f52-80e4-4a8b-aad7-d5a573f4b862_AssetPairs.json": "886a94793d560f2085373653d4fa6a278ed7375dbac26e7082a13b1d63ffb7c6",
   "runtime/raw/003a1f52-80e4-4a8b-aad7-d5a573f4b862_OHLC.json": "7150bf1d767b3b665ada09df8241132a152f424b6898a65b16199e05cebf04b8",
   "runtime/raw/003a1f52-80e4-4a8b-aad7-d5a573f4b862_Time.json": "7edf0699e466fe314c7ab2158ad98b61d23a507df5bb6f7f52c0bd5e79679820",
@@ -868,5 +869,8 @@
   "runtime/raw/fb66bab1-b937-429f-9f86-d999ab055a68_Time.json": "a88c25c68076e4556358b0bb452281480628aa3be4c44a3d12998a46be18aa6d",
   "runtime/raw/fc581c74-6e12-4cb3-b720-e003f16e4ed1_AssetPairs.json": "886a94793d560f2085373653d4fa6a278ed7375dbac26e7082a13b1d63ffb7c6",
   "runtime/raw/fc581c74-6e12-4cb3-b720-e003f16e4ed1_OHLC.json": "a22c8b3132a7e7fe6d662be336870e8c49d5d7a1079d097fb4157de6c7d4dd5c",
-  "runtime/raw/fc581c74-6e12-4cb3-b720-e003f16e4ed1_Time.json": "6fd2a3c03d7b254339a872f692574cf6f43343f613993819c286a2410d239f14"
+  "runtime/raw/fc581c74-6e12-4cb3-b720-e003f16e4ed1_Time.json": "6fd2a3c03d7b254339a872f692574cf6f43343f613993819c286a2410d239f14",
+  "runtime/raw/ff764a3c-9cee-474b-8320-048ef6fa4652_AssetPairs.json": "27a29acccba6b1a1466f74062b9c1774deacd2cf81dc38f1399448170efcf7a8",
+  "runtime/raw/ff764a3c-9cee-474b-8320-048ef6fa4652_OHLC.json": "0bb68e162df777457c50e5ca7c59be6465f571ca1d2a5025167bfae597b458ae",
+  "runtime/raw/ff764a3c-9cee-474b-8320-048ef6fa4652_Time.json": "cbf0b5516bc58ba00fabed9d41f83bc184294fe7d95b20e11e843b29440e3ef4"
 }
