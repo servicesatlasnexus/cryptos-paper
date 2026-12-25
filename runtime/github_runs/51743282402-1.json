@@ -1,0 +1,9 @@
+{
+  "RUN_EVENT": "schedule",
+  "RUN_ID": "51743282402",
+  "RUN_ATTEMPT": "1",
+  "CODE_SHA": "8f5178483c3ba7b97f42bc470c7f86d97d8ec0b0",
+  "CRON_EXPRESSION": "37 * * * *",
+  "state_parent": "7767ec4ff00cc8ea9fbf3f55d0eb01fcfdba2d2e",
+  "recorded_at": "2026-12-25T06:56:13.635036+00:00"
+}
