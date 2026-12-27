@@ -1,0 +1,9 @@
+{
+  "RUN_EVENT": "workflow_dispatch",
+  "RUN_ID": "52089144815",
+  "RUN_ATTEMPT": "1",
+  "CODE_SHA": "8f5178483c3ba7b97f42bc470c7f86d97d8ec0b0",
+  "CRON_EXPRESSION": "",
+  "state_parent": "15da3efa1905fbff7f30d1108f31b2cc178524c0",
+  "recorded_at": "2026-12-27T09:37:11.974065+00:00"
+}
