@@ -2,7 +2,7 @@
   "portfolio": {
     "initial": 34.71282083324655,
     "cash": 2.2154691947662286e-07,
-    "equity": 36.60037035599254,
+    "equity": 36.118089197256,
     "peak": 37.27344406104243,
     "drawdown": 0.061199110063478335,
     "realized": 0,
@@ -18,30 +18,30 @@
       "peak": 70.33
     },
     "start": 1797148800,
-    "last_bar": 1798502400,
+    "last_bar": 1798516800,
     "initialized_at": "2026-12-13T06:16:38+00:00",
-    "last_success": "2026-12-29T07:37:13+00:00",
-    "last_market_close": "2026-12-29T04:00:00+00:00",
+    "last_success": "2026-12-29T08:37:17+00:00",
+    "last_market_close": "2026-12-29T08:00:00+00:00",
     "next_signal": {
       "entry": false,
       "target": null,
-      "stopdist": 3.820000000000004,
+      "stopdist": 3.8525000000000027,
       "trail": 3.5,
       "hold": 90,
       "exit": false,
       "regime": "haussier",
-      "atr": 1.0914285714285725
+      "atr": 1.1007142857142864
     },
     "mode": "PAPER_ONLY",
-    "processed_this_run": 0
+    "processed_this_run": 1
   },
   "last_run": {
-    "id": "bf3e1b8a-26f7-43ef-8d91-64e442e85238",
-    "started_at": "2026-12-29T07:37:13.540194+00:00",
+    "id": "d87113cf-5d86-479b-b1ff-c95bfc41d7dc",
+    "started_at": "2026-12-29T08:37:17.569457+00:00",
     "mode": "PAPER_ONLY",
     "status": "OK",
-    "processed": 0,
-    "market_close": "2026-12-29T04:00:00+00:00",
-    "finished_at": "2026-12-29T07:37:14.215143+00:00"
+    "processed": 1,
+    "market_close": "2026-12-29T08:00:00+00:00",
+    "finished_at": "2026-12-29T08:37:18.222793+00:00"
   }
 }
