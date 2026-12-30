@@ -1,5 +1,5 @@
 CRYPTOS — PHASE 3 — PAPIER UNIQUEMENT
-Dernière tentative : {"id": "1f8a734d-711c-4569-821c-ed61360cf71f", "started_at": "2026-12-30T00:37:13.392227+00:00", "mode": "PAPER_ONLY", "status": "OK", "processed": 1, "market_close": "2026-12-30T00:00:00+00:00", "finished_at": "2026-12-30T00:37:14.072495+00:00"}
+Dernière tentative : {"id": "2f996a6f-b4fe-4624-a3de-69e566af5cdc", "started_at": "2026-12-30T01:37:16.758449+00:00", "mode": "PAPER_ONLY", "status": "OK", "processed": 0, "market_close": "2026-12-30T00:00:00+00:00", "finished_at": "2026-12-30T01:37:17.429313+00:00"}
 
 Capital initial USD : 34.71282083
 Valeur liquidative USD : 35.66760680
