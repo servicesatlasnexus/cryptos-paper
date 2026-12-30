@@ -9,30 +9,30 @@
     "trades": 1,
     "position": null,
     "start": 1797148800,
-    "last_bar": 1798632000,
+    "last_bar": 1798646400,
     "initialized_at": "2026-12-13T06:16:38+00:00",
-    "last_success": "2026-12-30T19:37:15+00:00",
-    "last_market_close": "2026-12-30T16:00:00+00:00",
+    "last_success": "2026-12-30T20:37:16+00:00",
+    "last_market_close": "2026-12-30T20:00:00+00:00",
     "next_signal": {
       "entry": false,
       "target": null,
-      "stopdist": 5.055000000000005,
+      "stopdist": 5.130000000000004,
       "trail": 3.5,
       "hold": 90,
       "exit": true,
       "regime": "lateral",
-      "atr": 1.4442857142857157
+      "atr": 1.4657142857142869
     },
     "mode": "PAPER_ONLY",
-    "processed_this_run": 0
+    "processed_this_run": 1
   },
   "last_run": {
-    "id": "84a9ab32-8d6b-4353-98f1-587dc1bb8981",
-    "started_at": "2026-12-30T19:37:15.136054+00:00",
+    "id": "20816036-6f14-4863-8b5c-05bc889f6fd2",
+    "started_at": "2026-12-30T20:37:16.820719+00:00",
     "mode": "PAPER_ONLY",
     "status": "OK",
-    "processed": 0,
-    "market_close": "2026-12-30T16:00:00+00:00",
-    "finished_at": "2026-12-30T19:37:15.846729+00:00"
+    "processed": 1,
+    "market_close": "2026-12-30T20:00:00+00:00",
+    "finished_at": "2026-12-30T20:37:17.474368+00:00"
   }
 }
