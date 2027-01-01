@@ -11,7 +11,7 @@
     "start": 1797148800,
     "last_bar": 1798776000,
     "initialized_at": "2026-12-13T06:16:38+00:00",
-    "last_success": "2027-01-01T08:37:13+00:00",
+    "last_success": "2027-01-01T09:37:13+00:00",
     "last_market_close": "2027-01-01T08:00:00+00:00",
     "next_signal": {
       "entry": false,
@@ -24,15 +24,15 @@
       "atr": 1.6714285714285708
     },
     "mode": "PAPER_ONLY",
-    "processed_this_run": 1
+    "processed_this_run": 0
   },
   "last_run": {
-    "id": "0148a238-219a-4a62-b173-be5a86941856",
-    "started_at": "2027-01-01T08:37:13.834408+00:00",
+    "id": "dd67dd53-c8cd-4d1c-9138-f473262054e9",
+    "started_at": "2027-01-01T09:37:13.681913+00:00",
     "mode": "PAPER_ONLY",
     "status": "OK",
-    "processed": 1,
+    "processed": 0,
     "market_close": "2027-01-01T08:00:00+00:00",
-    "finished_at": "2027-01-01T08:37:14.422700+00:00"
+    "finished_at": "2027-01-01T09:37:14.160358+00:00"
   }
 }
